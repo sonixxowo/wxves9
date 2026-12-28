@@ -37,10 +37,10 @@ export default function TrackRow({ index, onPreview, onPreviewEnd }) {
         >
           {track.title}
         </span>
-        <span className="flex items-center gap-3 font-mono-custom text-[10px] text-ash uppercase tracking-[0.25em] mt-2">
+        <span className="flex flex-wrap items-center gap-x-3 font-mono-custom text-[10px] text-ash uppercase tracking-[0.25em] mt-2">
           {track.type}
           <span className="text-smear md:hidden">/</span>
-          <span className="md:hidden">{track.date}</span>
+          <span className="md:hidden whitespace-nowrap">{track.date}</span>
         </span>
       </span>
 
