@@ -30,7 +30,7 @@ npm run build    # production build to dist/
 Drop the mp3 and cover art into `public/`, then add an entry to `src/data/tracks.js`:
 
 ```js
-{ title: "Bloom", date: "01 / 01 / 26", type: "Single", cover: "/bloom.png", audioSrc: "/bloom.mp3" }
+{ title: "Bloom", date: "01 / 01 / 26", type: "Single", cover: "/bloom.webp", audioSrc: "/bloom.mp3" }
 ```
 
 ## Deploying
